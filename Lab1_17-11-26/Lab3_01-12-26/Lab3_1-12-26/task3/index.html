@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUET Residential Hall Seat Allotment Form</title>
+</head>
+<body>
+
+    <header>
+        <h1>RUET Residential Hall Seat Allotment Form</h1>
+        <hr>
+    </header>
+
+    <main>
+        <form action="#" method="POST" enctype="multipart/form-data">
+
+            <!-- Section A: Student Information -->
+            <fieldset>
+                <legend><strong>Section A: Student Information</strong></legend>
+
+                <p>
+                    <label for="name"><strong>Student's Full Name:</strong></label><br>
+                    <input type="text" id="name" name="name" size="40"
+                    placeholder="Enter your full name" required>
+                </p>
+
+                <p>
+                    <label for="father_name"><strong>Father's Name:</strong></label><br>
+                    <input type="text" id="father_name" name="father_name"
+                    size="40" placeholder="Enter father's name" required>
+                </p>
+
+                <p>
+                    <label for="mother_name"><strong>Mother's Name:</strong></label><br>
+                    <input type="text" id="mother_name" name="mother_name"
+                    size="40" placeholder="Enter mother's name" required>
+                </p>
+
+                <p>
+                    <label for="roll"><strong>RUET Roll Number:</strong></label><br>
+                    <input type="number" id="roll" name="roll"
+                    min="100000" max="9999999"
+                    placeholder="e.g., 2103001" required>
+                </p>
+
+                <p>
+                    <label for="series"><strong>Series / Session:</strong></label><br>
+                    <input type="text" id="series" name="series"
+                    placeholder="e.g., 21 Series (2021-22)" required>
+                </p>
+
+                <p>
+                    <label for="department"><strong>Department:</strong></label><br>
+                    <select id="department" name="department" required>
+                        <option value="">-- Select Department --</option>
+                        <option value="CSE">Computer Science & Engineering (CSE)</option>
+                        <option value="EEE">Electrical & Electronic Engineering (EEE)</option>
+                        <option value="ME">Mechanical Engineering (ME)</option>
+                        <option value="CE">Civil Engineering (CE)</option>
+                        <option value="ETE">Electronics & Telecommunication Engineering (ETE)</option>
+                        <option value="IPE">Industrial & Production Engineering (IPE)</option>
+                        <option value="GCE">Glass & Ceramic Engineering (GCE)</option>
+                        <option value="URP">Urban & Regional Planning (URP)</option>
+                        <option value="MTE">Mechatronics Engineering (MTE)</option>
+                        <option value="Arch">Architecture (Arch)</option>
+                        <option value="CFPE">Chemical & Food Process Engineering (CFPE)</option>
+                        <option value="BECM">Building Engineering & Construction Management (BECM)</option>
+                        <option value="MSE">Materials Science & Engineering (MSE)</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="year"><strong>Current Year / Semester:</strong></label><br>
+                    <select id="year" name="year" required>
+                        <option value="">-- Select Year --</option>
+                        <option value="1st Year">1st Year</option>
+                        <option value="2nd Year">2nd Year</option>
+                        <option value="3rd Year">3rd Year</option>
+                        <option value="4th Year">4th Year</option>
+                        <option value="Postgraduate">Postgraduate</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="current_cgpa"><strong>Current RUET CGPA (so far):</strong></label><br>
+                    <input type="number" id="current_cgpa" name="current_cgpa"
+                    step="0.01" min="0.00" max="4.00"
+                    placeholder="e.g., 3.75" required>
+                </p>
+
+                <p>
+                    <strong>Gender:</strong><br>
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other">Other</label>
+                </p>
+
+                <p>
+                    <label for="blood_group"><strong>Blood Group:</strong></label><br>
+                    <select id="blood_group" name="blood_group">
+                        <option value="">-- Select Blood Group --</option>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                    </select>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- Section B: Hall Preference & Contact Details -->
+            <fieldset>
+                <legend><strong>Section B: Hall Preference & Contact Details</strong></legend>
+
+                <p>
+                    <label for="hall_name"><strong>Preferred RUET Hall:</strong></label><br>
+                    <select id="hall_name" name="hall_name" required>
+                        <option value="">-- Select RUET Hall --</option>
+                        <option value="Shahid Lt. Selim Hall">Shahid Lt. Selim Hall</option>
+                        <option value="Shahid Shahidul Islam Hall">Shahid Shahidul Islam Hall</option>
+                        <option value="Shahid Abdul Hamid Hall">Shahid Abdul Hamid Hall</option>
+                        <option value="Tin Shed Hall (Extension)">Tin Shed Hall (Extension)</option>
+                        <option value="Shahid President Ziaur Rahman Hall">Shahid President Ziaur Rahman Hall</option>
+                        <option value="Sher-e-Bangla A K Fazlul Huq Hall">Sher-e-Bangla A K Fazlul Huq Hall</option>
+                        <option value="Nawab Foyzunnessa Chowdhurani Hall">Nawab Foyzunnessa Chowdhurani Hall</option>
+                        <option value="Male Hall-1">Male Hall-1 (New)</option>
+                        <option value="Male Hall-2">Male Hall-2 (New)</option>
+                        <option value="Male Hall-3">Male Hall-3 (New)</option>
+                        <option value="Female Hall-1">Female Hall-1 (New)</option>
+                        <option value="Female Hall-2">Female Hall-2 (New)</option>
+                    </select>
+                </p>
+
+                <p>
+                    <label for="room_pref"><strong>Preferred Room No (Optional):</strong></label><br>
+                    <input type="text" id="room_pref" name="room_pref"
+                    placeholder="e.g., 304">
+                </p>
+
+                <p>
+                    <label for="phone"><strong>Mobile Number:</strong></label><br>
+                    <input type="tel" id="phone" name="phone"
+                    pattern="[0-9]{11}" placeholder="017XXXXXXXX" required>
+                </p>
+
+                <p>
+                    <label for="email"><strong>Email Address:</strong></label><br>
+                    <input type="email" id="email" name="email"
+                    size="35" placeholder="example@student.ruet.ac.bd">
+                </p>
+
+                <p>
+                    <label for="address"><strong>Permanent Address:</strong></label><br>
+                    <textarea id="address" name="address" rows="4" cols="45"
+                    placeholder="Enter your full permanent address" required></textarea>
+                </p>
+
+                <p>
+                    <label for="distance"><strong>Distance from RUET (in km):</strong></label><br>
+                    <input type="number" id="distance" name="distance"
+                    min="0" max="1000" placeholder="e.g., 150" required>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- Section C: Academic Qualifications -->
+            <fieldset>
+                <legend><strong>Section C: Academic Qualifications</strong></legend>
+
+                <table border="1" cellpadding="8" cellspacing="0">
+                    <caption><strong>Academic Records (SSC, HSC, and B.Sc.)</strong></caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Examination</th>
+                            <th scope="col">Board/Institution</th>
+                            <th scope="col">Passing Year</th>
+                            <th scope="col">GPA/CGPA</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th scope="row">SSC</th>
+                            <td>
+                                <input type="text" name="ssc_board"
+                                aria-label="SSC Board/Institution"
+                                placeholder="e.g., Rajshahi" required>
+                            </td>
+                            <td>
+                                <input type="number" name="ssc_year"
+                                min="2000" max="2030"
+                                aria-label="SSC Passing Year"
+                                placeholder="e.g., 2019" required>
+                            </td>
+                            <td>
+                                <input type="number" name="ssc_gpa"
+                                step="0.01" min="1.00" max="5.00"
+                                aria-label="SSC GPA"
+                                placeholder="e.g., 5.00" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">HSC</th>
+                            <td>
+                                <input type="text" name="hsc_board"
+                                aria-label="HSC Board/Institution"
+                                placeholder="e.g., Rajshahi" required>
+                            </td>
+                            <td>
+                                <input type="number" name="hsc_year"
+                                min="2000" max="2030"
+                                aria-label="HSC Passing Year"
+                                placeholder="e.g., 2021" required>
+                            </td>
+                            <td>
+                                <input type="number" name="hsc_gpa"
+                                step="0.01" min="1.00" max="5.00"
+                                aria-label="HSC GPA"
+                                placeholder="e.g., 5.00" required>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">B.Sc.</th>
+                            <td>
+                                <input type="text" name="bsc_institution"
+                                aria-label="B.Sc. Institution"
+                                placeholder="e.g., RUET" required>
+                            </td>
+                            <td>
+                                <input type="number" name="bsc_year"
+                                min="2000" max="2035"
+                                aria-label="B.Sc. Passing Year"
+                                placeholder="Expected year">
+                            </td>
+                            <td>
+                                <input type="number" name="bsc_cgpa"
+                                step="0.01" min="0.00" max="4.00"
+                                aria-label="B.Sc. CGPA"
+                                placeholder="e.g., 3.75">
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <!-- Submit and Reset Buttons -->
+            <p>
+                <input type="submit" value="Submit Application">
+                <input type="reset" value="Reset Form">
+            </p>
+
+        </form>
+    </main>
+
+</body>
+</html>
